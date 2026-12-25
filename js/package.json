@@ -17,9 +17,9 @@
     "conformance": "node packages/conformance/dist/main.js"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.15",
-    "fast-check": "4.10.2",
-    "typescript": "7.0.2",
-    "vitest": "5.0.4"
+    "@biomejs/biome": "2.6.11",
+    "fast-check": "5.0.1",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
   }
 }
